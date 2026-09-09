@@ -4,6 +4,9 @@ Changelog
 
 [UNRELEASED]
 ============
+* [BUGFIX]: ``TIME_FROM_ROS_TIME`` stamped every point cloud one full frame period early
+  (regression since the count-based scan completion in 0.14.0); stamps are now derived
+  from the scan's own packet arrival times.
 * [BUGFIX]: Add the missing ``ament_cmake_gtest`` to the dependencies.
 * Use ``add_compile_definitions`` instead of ``add_definitions`` to set the ``EIGEN_MPL2_ONLY`` flag.
 * Add launch file, driver params, and os_sensor_node support for additional sensor configuration
